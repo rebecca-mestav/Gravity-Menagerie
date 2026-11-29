@@ -58,8 +58,7 @@ func _physics_process(delta: float) -> void:
 	if _over:
 		return
 	var bounds := Rect2(Vector2.ZERO, screen_size)
-	for b: Body in bodies:
-		b.step(bodies, bounds, true)
+	Physics.step(bodies, bounds, true)
 	for f: Food in foods:
 		f.step(bodies)
 	for b: Body in bodies:

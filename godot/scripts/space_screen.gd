@@ -31,8 +31,7 @@ func _bounds() -> Rect2:
 
 
 func _physics_process(_delta: float) -> void:
-	for b: Body in bodies:
-		b.step(bodies, _bounds(), false)
+	Physics.step(bodies, _bounds(), false)
 	for b: Body in bodies:
 		b.refresh_look()
 
